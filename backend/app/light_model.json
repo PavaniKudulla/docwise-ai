@@ -1,0 +1,22 @@
+{
+  "features": [
+    "question words",
+    "question words in one sentence",
+    "word pairs",
+    "closest sentence",
+    "closest words",
+    "keyword score",
+    "lead over others"
+  ],
+  "weights": [
+    -3.1294,
+    2.902,
+    0.5663,
+    5.5683,
+    2.228,
+    4.2146,
+    7.5961
+  ],
+  "bias": -9.7813,
+  "limit": 0.21
+}

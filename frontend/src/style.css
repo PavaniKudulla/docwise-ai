@@ -1,0 +1,13 @@
+:root {
+  --font: 'Hanken Grotesk Variable', system-ui, sans-serif;
+  --marker: #ffe45c;
+  --muted: #52636a;
+  --line: #d3dcda;
+}
+html { overflow-y: auto; }
+body, .v-application, .v-btn, .v-field, .v-field__input { font-family: var(--font) !important; }
+.v-application { line-height: 1.55; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+mark { background: var(--marker); color: inherit; padding: 0.1em 0.15em; border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+:focus-visible { outline: 3px solid #0b5d57; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
